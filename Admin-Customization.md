@@ -1,9 +1,11 @@
 ### admin html files location
 https://github.com/sininen-blue/document-tracker/tree/main/django_main/templates/admin
+
 ``django_main/templates/admin/``
 
 ### admin css files location
 https://github.com/sininen-blue/document-tracker/tree/main/django_main/document_tracker/static/admin/css
+
 ``django_main/document_tracker/static/admin/css/``
 
 ### django admin customization tutorial
